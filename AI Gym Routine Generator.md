@@ -18,15 +18,15 @@
 
 <br/>
 
-<a href="https://share.google/qeodFY9RkRhe0JakM">
+<a href="https://share.google/X9Qeyp0egxD5QiWjT">
   <img src="https://img.shields.io/badge/🚀_TRY_APP-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=CC451B" alt="Try App" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/qeodFY9RkRhe0JakM">
+<a href="https://share.google/X9Qeyp0egxD5QiWjT">
   <img src="https://img.shields.io/badge/📥_GET_SOURCE-FF8A65?style=for-the-badge&logo=github&logoColor=white&labelColor=CC6E51" alt="Get Source" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/qeodFY9RkRhe0JakM">
+<a href="https://share.google/X9Qeyp0egxD5QiWjT">
   <img src="https://img.shields.io/badge/📚_DOCS-FFB74D?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=CC923E" alt="Docs" height="45"/>
 </a>
 
@@ -155,13 +155,13 @@ Found a bug? Want to add support for new exercises or diets?
 
 <div align="center">
 
-<a href="https://share.google/qeodFY9RkRhe0JakM">
+<a href="https://share.google/X9Qeyp0egxD5QiWjT">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/qeodFY9RkRhe0JakM">
+<a href="https://share.google/X9Qeyp0egxD5QiWjT">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-FF5722?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/qeodFY9RkRhe0JakM">
+<a href="https://share.google/X9Qeyp0egxD5QiWjT">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-FFB74D?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
 
